@@ -1,5 +1,7 @@
 # Irish Property Price Index: mix-adjusted vs headline
 
+**How it was built:** Designed and directed by Aleksandrs Drozdovs, built with Claude Code. Tests, run in CI, decide when it is done.
+
 A dbt + DuckDB analytics-engineering project on the PSRA Residential
 Property Price Register (797,774 sale records, Ireland, 2010–2026): a
 fixed-base-weight **stratified-median price index**, built entirely in
